@@ -1,6 +1,11 @@
 # File Metadata Management System
 
-A production-ready Django application for managing file uploads with automatic metadata extraction, JWT authentication, and Redis-backed analytics caching.
+<img width="1905" height="912" alt="Screenshot 2026-02-17 104054" src="https://github.com/user-attachments/assets/c9876d6a-a49c-4e7c-ab98-2ef652ea4922" />
+<img width="1910" height="965" alt="Screenshot 2026-02-17 103956" src="https://github.com/user-attachments/assets/bd18082d-730f-4e5f-b627-873166c672ae" />
+
+
+
+#### A production-ready Django application for managing file uploads with automatic metadata extraction, JWT authentication, and Redis-backed analytics caching.
 
 ## Features
 
